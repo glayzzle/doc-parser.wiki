@@ -1,5 +1,3 @@
-# The purpose
-
 The parser *MUST* extract any docblock, and make them available into the AST.
 
 An docblock is a META definition of an element, so it *MUST* be attached to the corresponding node, and should not be an standalone element :
